@@ -1,0 +1,55 @@
+{
+    "version":  "20261225-011608",
+    "files":  [
+                  {
+                      "name":  "eac_prep.exe",
+                      "sha256":  "0EEF899762EA7801CE646E10F9D9788CBF4E5C87F21DE740E91C6CE53BAF71CF",
+                      "size":  139776
+                  },
+                  {
+                      "name":  "Gh0stTest.cer",
+                      "sha256":  "B6B406834C74383A4EA4FC983D0F61B646FEF366E163C84F7999CFD813C99731",
+                      "size":  759
+                  },
+                  {
+                      "name":  "ghost_rw.sys",
+                      "sha256":  "76B5AA7A645EE04E1C7DFD8F263D9DC7B0787BD3FFA5037F5F09095F491D2C94",
+                      "size":  13640
+                  },
+                  {
+                      "name":  "launch_rdx.ps1",
+                      "sha256":  "6230C0CC9F490611F45F4ACA62C32BF31FC79AEB4C04F02F2D5FA6F9B1FBDF78",
+                      "size":  1749
+                  },
+                  {
+                      "name":  "menu.ini",
+                      "sha256":  "EC386B1441BEB86A771087D3295B550BC893BDD9C5AF52396CFCEBFD86FB2A78",
+                      "size":  754
+                  },
+                  {
+                      "name":  "offsets.ini",
+                      "sha256":  "9069A1C678969F5C8346F12A85355F57CBE62F7BE93CC0F7C7EBF84CB64071E8",
+                      "size":  2016
+                  },
+                  {
+                      "name":  "RDX_Setup.ps1",
+                      "sha256":  "BBCE5B107AC14B2CEE29FDF94D51AB613AEB4A7117BA307DB86A9EDFF92CDCB7",
+                      "size":  7011
+                  },
+                  {
+                      "name":  "RDX_Updater.ps1",
+                      "sha256":  "32FB6DD84C99E26885C0C2E5FCFAFEA50D14232DCAAC26359AF6CEC32D272D54",
+                      "size":  4367
+                  },
+                  {
+                      "name":  "RDXCheat.exe",
+                      "sha256":  "17A945622DDC86263A9455A53736083E3442359F9304D12077A8BD68C865E38B",
+                      "size":  448512
+                  },
+                  {
+                      "name":  "README.txt",
+                      "sha256":  "73E02C1E4EEFD38C947EA8ED469EC93D0D7DEDB827F23A3FE0D14DE90C211040",
+                      "size":  2525
+                  }
+              ]
+}
